@@ -1,0 +1,19 @@
+# Cursor / IDE
+.cursor/
+
+# Dependencies & build
+node_modules/
+dist/
+.vite/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+.vercel
